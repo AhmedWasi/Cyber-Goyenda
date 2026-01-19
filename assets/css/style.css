@@ -1,0 +1,48 @@
+/* ======================================= */
+/* GLOBAL */
+body { font-family: 'Inter', sans-serif; }
+.section-box { padding: 3rem 1rem; }
+.auth-box, .hcard, .faq-container, .contact-box { border-radius: 1rem; padding: 2rem; border: 1px solid #06b6d4; box-shadow: 0 0 20px #06b6d4; background-color: rgba(0,0,0,0.75); }
+h1,h2,h3,h4,h5,h6 { font-weight: bold; }
+
+/* HEADER */
+.logo-img { height: 50px; width: auto; transition: all 0.3s ease; }
+
+/* HERO */
+.hero-bg { background-image: url('../images/dd.jpg'); background-size: cover; background-position: center; height: 100vh; display: flex; align-items: center; justify-content: center; }
+.hcard { text-align: center; }
+.hbtn { background-color:#06b6d4; color:black; padding:0.75rem 2rem; border-radius:0.5rem; font-weight:bold; transition: all 0.3s ease; display:inline-block; }
+.hbtn:hover { background-color:#22d3ee; transform: scale(1.05); box-shadow:0 0 15px #22d3ee; }
+.hbtn.green { background-color:#22c55e; }
+.hbtn.green:hover { background-color:#4ade80; box-shadow:0 0 15px #4ade80; }
+
+/* LOGIN / REGISTER FORMS */
+.auth-input { width: 100%; padding:0.75rem; border-radius:0.5rem; border:1px solid #374151; background-color:black; color:white; margin-bottom:0.75rem; }
+.auth-btn { width:100%; padding:0.75rem; border-radius:0.5rem; font-weight:bold; background-color:#06b6d4; color:black; transition: all 0.3s ease; }
+.auth-btn:hover { background-color:#22d3ee; transform:scale(1.05); box-shadow:0 0 15px #22d3ee; }
+.auth-btn.green { background-color:#22c55e; }
+.auth-btn.green:hover { background-color:#4ade80; box-shadow:0 0 15px #4ade80; }
+
+/* FAQ */
+.faq-box { margin-bottom:1rem; border-radius:0.75rem; border:1px solid #06b6d4; padding:1rem; cursor:pointer; }
+.faq-q { font-weight:600; color:#06b6d4; }
+.faq-a { margin-top:0.5rem; color:#d1d5db; } /* display:none remove koro */
+
+
+/* TABLE (ADMIN) */
+table { width:100%; border-collapse: collapse; }
+th, td { padding:0.75rem; border-bottom:1px solid #374151; }
+th { background-color:#1f2937; }
+button { cursor:pointer; }
+
+/* SUCCESS COUNTER */
+#counter { font-size:4rem; font-weight:bold; color:#22c55e; text-shadow:0 0 15px #22c55e; }
+
+/* CONTACT */
+.contact-box p { margin-bottom:0.5rem; }
+
+/* ANIMATIONS */
+@keyframes slide-up { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }
+.animate-slide-up { animation: slide-up 1s ease forwards; }
+.animate-pulse { animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.6; } }
